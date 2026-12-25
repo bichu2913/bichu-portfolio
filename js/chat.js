@@ -174,6 +174,7 @@
         const transcript = state.history.map((m) => `${m.role === 'user' ? 'Visitor' : 'Assistant'}: ${m.content}`).join('\n');
         const isEmail = lead.contact.includes('@');
         window.emailjs.send(ej.serviceId, ej.templateId, {
+            name: lead.name, // used in the email template's opening line
             from_name: lead.name,
             from_email: isEmail ? lead.contact : '',
             reply_to: isEmail ? lead.contact : '',

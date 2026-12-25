@@ -600,6 +600,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     EMAILJS_SERVICE_ID,
                     EMAILJS_TEMPLATE_ID,
                     {
+                        name: String(formData.name || '').trim(), // used in the email template's opening line
                         from_name: String(formData.name || '').trim(),
                         from_email: String(formData.email || '').trim(),
                         phone: String(formData.phone || '').trim(),

@@ -104,6 +104,7 @@
         try {
             if (!canSend) throw new Error('EmailJS not available');
             await window.emailjs.send(ej.serviceId, ej.templateId, {
+                name: v.name, // used in the email template's opening line
                 from_name: v.name,
                 from_email: v.email,
                 reply_to: v.email,
