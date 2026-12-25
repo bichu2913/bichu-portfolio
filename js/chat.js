@@ -21,12 +21,27 @@
         { id: 'services', words: ['build', 'service', 'offer', 'what do you do', 'what does he do', 'can he make', 'can you make', 'develop'],
           answer: "Bichu builds complete products end to end:\n• Mobile apps (Flutter, Android, iOS)\n• Web apps and websites (Next.js, React, Django)\n• Backends and APIs\n• AI features: chatbots, RAG, agents, document and voice AI\n• Automation, IoT, data and ML, cloud and DevOps, browser extensions, desktop software and UI/UX design.",
           next: ['Tell me about TIAN', 'AI projects', 'I want to hire him'] },
-        { id: 'tian', words: ['tian', 'jewel', 'gold', 'diamond', 'case study', 'project', 'portfolio work', 'example', 'previous work'],
+        { id: 'tian', words: ['tian', 'jewel', 'gold', 'diamond', 'case study'],
           answer: "TIAN Gold & Diamond is a luxury jewellery platform Bichu built solo: the customer website, the mobile app, the backend and \"Ask TIAN\", an AI shopping assistant that can design from a picture. It has 16 collections, live IBJA gold rates and a gold value calculator. Stack: Flutter, Next.js, Supabase and generative AI. You can download the Android app from the TIAN card in the Projects section.",
           next: ['What else has he built?', 'I want something similar'] },
-        { id: 'more-work', words: ['what else', 'other project', 'more project', 'apps built', 'how many'],
-          answer: "Bichu has shipped 15+ apps. Most are company products under NDA, so the portfolio shows freelance work built from scratch: TIAN Gold & Diamond, this portfolio (Bichu OS) and Bichu Drift, a 3D racing game.",
-          next: ['Tell me about the game', 'Tell me about TIAN'] },
+        { id: 'licrea', words: ['licrea', 'his company', 'own product', 'products'],
+          answer: "Licrea is the software company Bichu founded in Kerala: licrea.in. Its products are DineCycle for restaurants (live), Foambay for car washes (ready to use), HospitalOS for clinics and hospitals (in development) and FleetDesk for taxi fleets (in testing).",
+          next: ['Tell me about DineCycle', 'Tell me about Foambay', 'I want something similar'] },
+        { id: 'dinecycle', words: ['dinecycle', 'restaurant', 'qr menu', 'cafe', 'food'],
+          answer: "DineCycle is restaurant software: a QR menu in English, Malayalam and Hindi, table ordering, a kitchen screen, GST billing and guest rewards. It's live at dinecycle.licrea.in",
+          next: ['Tell me about Foambay', 'I want something similar'] },
+        { id: 'foambay', words: ['foambay', 'car wash', 'carwash', 'detailing'],
+          answer: "Foambay is an Android app that runs a car wash: number plate scan at check-in, photos before the wash, live wash stages, payments, bookings, expenses and reports, in English and Malayalam. See foambay.licrea.in",
+          next: ['Tell me about DineCycle', 'I want something similar'] },
+        { id: 'hospitalos', words: ['hospitalos', 'hospital', 'clinic', 'healthcare', 'patient'],
+          answer: "HospitalOS is a multi-tenant hospital platform in development: roles and two-factor sign-in, audit trail, patient records, appointments, live token queues, wards and beds. Stack: Django, PostgreSQL, Redis, Celery and Flutter Web.",
+          next: ['Tell me about Licrea', 'I want something similar'] },
+        { id: 'fleetdesk', words: ['fleetdesk', 'fleet', 'taxi', 'driver'],
+          answer: "FleetDesk replaces a taxi fleet's handwritten book. Drivers log duty, kilometres, cash, UPI and fuel on their phone, commission is worked out automatically, and the owner approves reports and settles balances on the web. It's in testing.",
+          next: ['Tell me about Licrea', 'I want something similar'] },
+        { id: 'more-work', words: ['what else', 'other project', 'more project', 'apps built', 'how many', 'project', 'portfolio work', 'example', 'previous work'],
+          answer: "Bichu has shipped 15+ apps. Most are company products under NDA, so the portfolio shows his own work: TIAN Gold & Diamond for a jewellery brand, the Licrea products (DineCycle, Foambay, HospitalOS and FleetDesk), this portfolio (Bichu OS) and Bichu Drift, a 3D racing game.",
+          next: ['Tell me about Licrea', 'Tell me about the game', 'Tell me about TIAN'] },
         { id: 'ai', words: ['ai', 'gpt', 'llm', 'chatbot', 'rag', 'agent', 'openai', 'gemini', 'machine learning', 'ml', 'genai', 'generative'],
           answer: "AI is a big part of Bichu's work: chatbots and assistants grounded in your own data (RAG), AI agents, document and voice AI, and LLM features wired into apps. In TIAN he built \"Ask TIAN\", a shopping assistant with design-from-a-picture. He also writes about AI on Medium: medium.com/@bichuamz",
           next: ['I need an AI feature', 'Tell me about TIAN'] },
@@ -34,7 +49,7 @@
           answer: "Main stack: Flutter and Dart for mobile, Next.js and React for web, Python, Django and FastAPI for backends, Supabase and Firebase for data and auth, plus OpenAI, Gemini, LLMs and RAG for AI. Design in Figma; delivery with Git, Docker and GitHub Actions.",
           next: ['Experience', 'What does Bichu build?'] },
         { id: 'experience', words: ['experience', 'years', 'background', 'career', 'worked', 'company', 'companies', 'infigoes', 'sunrule', 'brototype', 'cv', 'resume'],
-          answer: "Bichu has 4+ years of experience:\n• Independent product developer (current)\n• Flutter Developer Lead, Infigoes Techcon LLP (2024–2026)\n• Flutter Developer, SunRule (2023–2024)\n• Flutter Developer Intern, Brototype (2022–2023)\nHis resume is in the Resume app or the Resume button at the top of the site.",
+          answer: "Bichu has 4+ years of experience:\n• Founder, Licrea (2026–present)\n• Independent product developer (current)\n• Flutter Developer Lead, Infigoes Techcon LLP (2024–2026)\n• Flutter Developer, SunRule (2023–2024)\n• Flutter Developer Intern, Brototype (2022–2023)\nHis resume is in the Resume app or the Resume button at the top of the site.",
           next: ['Is he available?', 'Skills'] },
         { id: 'available', words: ['available', 'availability', 'freelance', 'remote', 'job', 'open to', 'full time', 'full-time', 'part time', 'contract', 'role'],
           answer: "Yes. Bichu is available for remote roles, freelance projects and product collaborations. The fastest way to reach him is WhatsApp or email, and he replies within 24 hours.",
@@ -186,7 +201,7 @@
     /* ---------- View: renders the conversation into a mount point ---------- */
     const linkify = (text) => {
         const frag = document.createDocumentFragment();
-        const re = /((?:https?:\/\/)?(?:medium\.com|linkedin\.com|github\.com)\/[^\s]+|[\w.+-]+@[\w-]+\.[\w.]+|\+91 ?\d{10})/g;
+        const re = /((?:https?:\/\/)?(?:medium\.com|linkedin\.com|github\.com)\/[^\s]+|(?:[\w-]+\.)?licrea\.in|[\w.+-]+@[\w-]+\.[\w.]+|\+91 ?\d{10})/g;
         let last = 0;
         for (const m of text.matchAll(re)) {
             frag.append(text.slice(last, m.index));

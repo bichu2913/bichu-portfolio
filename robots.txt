@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bichu2913.github.io/bichu-portfolio/sitemap.xml
+Sitemap: https://bichu.licrea.in/sitemap.xml

@@ -2354,3 +2354,61 @@ img { max-width: 100%; }
 
 .tian-app-download { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 18px; }
 .tian-app-download small { color: var(--muted); font-size: 13px; }
+
+/* ---------- Licrea products ---------- */
+.products-head { margin: 56px 0 24px; }
+.products-head h3 { margin: 0 0 8px; font: 700 28px 'Syne', sans-serif; }
+.products-head p { max-width: 640px; margin: 0; color: var(--muted); line-height: 1.7; }
+.products-head a, .timeline-content h5 a, .app-facts a { color: var(--accent); }
+
+.products-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--surface);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.product-card:hover { border-color: rgba(217,183,120,0.55); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+
+.product-media {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 340px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(70% 90% at 70% 10%, rgba(217,183,120,0.24), transparent 70%), #0f1216;
+}
+.product-media.is-cutout img { width: auto; height: 340px; margin-top: 12px; }
+.product-media.is-phones { gap: 14px; padding: 44px 20px 0; }
+.product-media.is-phones .phone-frame { flex: 0 1 168px; }
+.product-media.is-phones .phone-frame:nth-child(2) { margin-top: 26px; }
+.product-media.is-browser { align-items: center; padding: 24px; }
+.product-media.is-browser .browser-frame { width: 100%; }
+.product-media.has-phone { align-items: flex-start; }
+.product-media.has-phone .browser-frame { margin-right: 12%; }
+.product-media.has-phone .phone-frame { position: absolute; right: 24px; top: 92px; width: 132px; padding: 5px; border-radius: 22px; }
+.product-media.has-phone .phone-frame img { border-radius: 17px; }
+
+.product-body { display: flex; flex: 1; flex-direction: column; padding: 28px; }
+.product-body h3 { margin: 0; font: 700 26px 'Syne', sans-serif; }
+.product-kind { margin: 4px 0 12px; color: var(--accent); font-size: 14px; }
+.product-body p { color: var(--muted); line-height: 1.7; }
+.product-body .tech-stack { margin-top: auto; padding-top: 14px; }
+
+@media (max-width: 991px) {
+    .products-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 575px) {
+    .product-media { height: 270px; }
+    .product-media.is-cutout img { height: 270px; }
+    .product-media.is-phones { gap: 10px; padding: 22px 14px 0; }
+    .product-media.is-browser { padding: 16px; }
+    .product-media.has-phone .phone-frame { right: 16px; top: 70px; width: 104px; }
+    .product-body { padding: 24px 20px; }
+}

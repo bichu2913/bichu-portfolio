@@ -1461,3 +1461,6 @@
         font-size: 18px;
     }
 }
+
+/* tall app screenshots in the Projects window show their top part */
+.app-game .app-shot-top { object-position: top; }

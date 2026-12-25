@@ -8,6 +8,8 @@ window.SERVICES_DATA = (() => {
         jobs: { label: 'GenAI Job Market Analyzer (article)', url: 'https://medium.com/@bichuamz/building-a-genai-job-market-analyzer-scraping-cleaning-and-analyzing-thousands-of-ai-job-8f8b1eb8a16a' },
     };
     const TIAN = { label: 'TIAN Gold & Diamond', url: 'https://tiangoldanddiamond.com/' };
+    const DINECYCLE = { label: 'DineCycle restaurant software', url: 'https://dinecycle.licrea.in/' };
+    const FOAMBAY = { label: 'Foambay car wash app', url: 'https://foambay.licrea.in/' };
     const PORTFOLIO = { label: 'This portfolio (Bichu OS)', url: '#home' };
 
     return {
@@ -25,7 +27,7 @@ window.SERVICES_DATA = (() => {
                 description: 'I design and build production-ready mobile apps with Flutter: smooth interfaces, clean architecture and reliable backends, so one codebase ships to both Android and iOS and stays easy to grow.',
                 features: ['Android applications', 'iOS applications', 'Cross-platform applications', 'E-commerce applications', 'Business applications', 'AI-powered mobile applications'],
                 tech: ['Flutter', 'Dart', 'Firebase', 'REST APIs'],
-                examples: [{ label: 'TIAN Gold & Diamond mobile app', url: TIAN.url }],
+                examples: [{ label: 'TIAN Gold & Diamond mobile app', url: TIAN.url }, FOAMBAY],
             },
             {
                 id: 'webapp', group: 'apps', icon: 'bi-window-stack',
@@ -34,7 +36,7 @@ window.SERVICES_DATA = (() => {
                 description: 'Secure, scalable web applications for real operations: dashboards, internal tools and customer-facing platforms built with modern frameworks and a solid backend.',
                 features: ['SaaS platforms', 'Business management systems', 'Admin dashboards', 'CRM and ERP systems', 'Booking platforms', 'Customer portals'],
                 tech: ['React', 'Next.js', 'Django', 'JavaScript'],
-                examples: [{ label: 'TIAN web platform', url: TIAN.url }],
+                examples: [{ label: 'TIAN web platform', url: TIAN.url }, DINECYCLE],
             },
             {
                 id: 'desktop', group: 'apps', icon: 'bi-display',

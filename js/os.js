@@ -410,7 +410,7 @@
                 ].join('\n')),
                 whoami: () => print('Bichu B Nadhan: Flutter Developer Lead & AI Full Stack Developer.\nBuilds mobile apps, websites, backends and AI features, end to end.\nAlappuzha, Kerala, India.'),
                 about: () => open('about', 'Opening About…'),
-                projects: () => open('projects', 'Opening Projects… (featured: TIAN Gold & Diamond)'),
+                projects: () => open('projects', 'Opening Projects… (TIAN, DineCycle, Foambay, HospitalOS, FleetDesk)'),
                 skills: () => open('skills', 'Opening Skills…'),
                 resume: () => open('resume', 'Opening Resume…'),
                 contact: () => open('contact', 'Opening Contact… or email bichuamz@gmail.com'),

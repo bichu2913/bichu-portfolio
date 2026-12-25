@@ -1,6 +1,6 @@
 # Bichu B Nadhan · Portfolio
 
-**Live site: [bichu2913.github.io/bichu-portfolio](https://bichu2913.github.io/bichu-portfolio/)**
+**Live site: [bichu.licrea.in](https://bichu.licrea.in/)**
 
 Portfolio of **Bichu B Nadhan**, a Flutter Developer Lead and AI full stack developer from Alappuzha, Kerala, India. I build complete products end to end: mobile apps, websites, backends and AI features.
 
@@ -8,7 +8,8 @@ Portfolio of **Bichu B Nadhan**, a Flutter Developer Lead and AI full stack deve
 
 - **Bichu OS:** the hero is a working mini computer, with a boot sequence, draggable windows, a terminal (try `help`), a music player and the *Ask Bichu* assistant.
 - **Projects:** TIAN Gold & Diamond, a jewellery commerce platform built solo (website, Flutter app, backend and AI assistant), with real app screenshots and an Android download.
-- **Bichu Drift:** a 3D night-time drift racing game built from scratch in Three.js, with a global leaderboard. [Play it](https://bichu2913.github.io/bichu-portfolio/game.html).
+- **Licrea products:** [DineCycle](https://dinecycle.licrea.in/) for restaurants, [Foambay](https://foambay.licrea.in/) for car washes, HospitalOS (in development) and FleetDesk (in testing).
+- **Bichu Drift:** a 3D night-time drift racing game built from scratch in Three.js, with a global leaderboard. [Play it](https://bichu.licrea.in/game.html).
 - **Services, skills, experience and writing:** articles are pulled from Medium every week.
 
 Built with HTML, CSS and JavaScript, Bootstrap 5, Three.js, Supabase and EmailJS.
