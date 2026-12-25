@@ -1,0 +1,27 @@
+name: Check leaderboard
+
+# Supabase pauses free projects after 7 days without activity, which takes the
+# Bichu Drift leaderboard offline. This reads it every other day. A failed run
+# means the leaderboard is offline: restore the project in the Supabase dashboard.
+on:
+  schedule:
+    - cron: "30 3 */2 * *"
+  workflow_dispatch: # allow a manual run from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/leaderboard.yml
+      - scripts/check_leaderboard.sh
+      - js/game/leaderboard.js
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the leaderboard
+        run: bash scripts/check_leaderboard.sh
